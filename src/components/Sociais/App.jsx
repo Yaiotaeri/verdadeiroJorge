@@ -15,7 +15,7 @@ export default function Sociais() {
   };
 
   return (
-    <div className="w-full bg-[#111] py-6 mt-10">
+    <div className="w-full bg-[#111] py-6 mt-10 fixed bottom-0">
       <div className="max-w-[1200px] mx-auto flex justify-between items-center px-4">
         <p className="text-gray-400 text-sm font-body">© 2026 Via Specialty Coffee</p>
 
